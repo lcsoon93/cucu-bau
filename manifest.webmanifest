@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Cucù Bau",
+  "short_name": "Cucù Bau",
+  "description": "Giochi per bambini di 2 anni: versi degli animali, sirene, colori, puzzle e bolle.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#8fd3f0",
+  "theme_color": "#8fd3f0",
+  "categories": ["kids", "education", "games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

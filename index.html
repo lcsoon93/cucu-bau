@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Cucù Bau</title>
+<meta name="description" content="Giochi per bambini di 2 anni: versi degli animali, sirene, colori, puzzle e bolle.">
+<meta name="theme-color" content="#8fd3f0">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cucù Bau">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app"></main>
+<div id="festa" aria-hidden="true"></div>
+<dialog id="grandi" aria-labelledby="gt">
+  <h2 id="gt">Per i grandi</h2>
+  <label class="riga">Volume <input id="vol" type="range" min="0.1" max="1" step="0.05"></label>
+  <label class="riga">Voce che dice i nomi <input id="voce" type="checkbox"></label>
+  <button id="installa" class="btn" hidden>Installa sul telefono</button>
+  <h3>Installare l'app</h3>
+  <p><b>iPhone e iPad:</b> in Safari tocca Condividi, poi «Aggiungi alla schermata Home».<br><b>Android:</b> in Chrome apri il menu ⋮, poi «Installa app».</p>
+  <h3>Evitare che esca dal gioco</h3>
+  <p><b>iPhone e iPad:</b> Impostazioni › Accessibilità › Accesso guidato.<br><b>Android:</b> cerca «Blocco su schermo» nelle impostazioni.</p>
+  <p>Funziona senza internet dopo la prima apertura. Niente pubblicità, acquisti o raccolta dati.</p>
+  <button id="chiudi" class="btn">Torna al gioco</button>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
